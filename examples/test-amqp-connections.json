@@ -1,0 +1,14 @@
+{
+  "AMQPConnections": {
+    "target": {
+      "uri": "tcp://host:6449?trustStorePath=/client.ts",
+      "transportConfigurations": {
+        "target": {
+          "params": {
+            "trustStorePassword": "pass"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "globalMaxSize": "100M",
+  "globalMaxMessages": "50000",
+  "journalFileSize": "10MB",
+  "journalBufferSize_AIO": "512K",
+  "journalBufferSize_NIO": "256K",
+  "maxDiskUsage": 90,
+  "diskScanPeriod": 5000,
+  "addressSettings": {
+    "test": {
+      "maxSizeBytes": "10M",
+      "pageSizeBytes": "1MB",
+      "maxReadPageBytes": 20000000
+    }
+  }
+}

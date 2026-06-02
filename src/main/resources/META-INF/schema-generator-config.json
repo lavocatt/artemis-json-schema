@@ -1,0 +1,77 @@
+{
+  "prettyPrint": true,
+  "ignoredProperties": [
+    "class",
+    "type",
+    "uri",
+    "parent"
+  ],
+  "ignoredPropertiesReason": {
+    "class": "Java Object.getClass() - not a config property",
+    "type": "Polymorphic discriminator - handled separately",
+    "uri": "Internal field not exposed in broker.properties",
+    "parent": "Circular reference - causes infinite recursion"
+  },
+  "factoryInterfaces": [
+    "org.apache.activemq.artemis.spi.core.remoting.AcceptorFactory",
+    "org.apache.activemq.artemis.spi.core.remoting.ConnectorFactory",
+    "javax.security.auth.spi.LoginModule"
+  ],
+  "factoryScanPackages": [
+    "org.apache.activemq.artemis.core.remoting",
+    "org.apache.activemq.artemis.spi.core.security.jaas"
+  ],
+  "javadocSourceDirs": [
+    "artemis-server/src/main/java",
+    "artemis-commons/src/main/java"
+  ],
+  "xsdPath": "artemis-server/src/main/resources/schema/artemis-configuration.xsd",
+  "xmlParserSource": "org/apache/activemq/artemis/core/deployers/impl/FileConfigurationParser.java",
+  "xmlParserMethodToPath": {
+    "parseAddressConfiguration": "addressConfigurations.*",
+    "parseQueueConfiguration": "addressConfigurations.*.queueConfigurations.*",
+    "parseDivertConfiguration": "divertConfigurations.*",
+    "parseFederationConfiguration": "federationConfigurations.*",
+    "parseBridgeConfiguration": "bridgeConfigurations.*",
+    "parseClusterConnectionConfiguration": "clusterConfigurations.*",
+    "parseAcceptorTransportConfiguration": "acceptorConfigurations.*",
+    "parseConnectorTransportConfiguration": "connectorConfigurations.*",
+    "parseBroadcastGroupConfiguration": "broadcastGroupConfigurations.*",
+    "parseDiscoveryGroupConfiguration": "discoveryGroupConfigurations.*",
+    "parseAddressSettings": "addressSettings.*"
+  },
+  "reloadableConfigSource": "org/apache/activemq/artemis/core/server/impl/ActiveMQServerImpl.java",
+  "jaasSourceDir": "artemis-server/src/main/java/org/apache/activemq/artemis/spi/core/security/jaas",
+  "factoryParameterFiles": [
+    "artemis-core-client/src/main/java/org/apache/activemq/artemis/core/remoting/impl/netty/TransportConstants.java"
+  ],
+  "constantSourceFiles": [
+    "artemis-core-client/src/main/java/org/apache/activemq/artemis/api/config/ActiveMQDefaultConfiguration.java",
+    "artemis-server/src/main/java/org/apache/activemq/artemis/core/settings/impl/AddressSettings.java",
+    "artemis-server/src/main/java/org/apache/activemq/artemis/core/config/impl/ConfigurationImpl.java",
+    "artemis-server/src/main/java/org/apache/activemq/artemis/core/client/impl/ServerLocatorImpl.java",
+    "artemis-core-client/src/main/java/org/apache/activemq/artemis/core/remoting/impl/netty/TransportConstants.java"
+  ],
+  "xsdComplexTypeToPathPattern": {
+    "divertType": "divertConfigurations.*",
+    "federationType": "federationConfigurations.*",
+    "bridgeType": "bridgeConfigurations.*",
+    "cluster-connectionType": "clusterConnections.*",
+    "broadcastGroupType": "broadcastGroups.*",
+    "discoveryGroupType": "discoveryGroups.*",
+    "addressSettingType": "addressSettings.*",
+    "queueType": "queues.*",
+    "addressType": "addresses.*",
+    "connector-serviceType": "connectorServices.*",
+    "haReplicationType": "haPolicyConfiguration.*",
+    "haSharedStoreType": "haPolicyConfiguration.*",
+    "replicationPrimaryPolicyType": "haPolicyConfiguration.*",
+    "replicationBackupPolicyType": "haPolicyConfiguration.*",
+    "sharedStorePrimaryPolicyType": "haPolicyConfiguration.*",
+    "sharedStoreBackupPolicyType": "haPolicyConfiguration.*",
+    "metricsType": "metricsConfiguration",
+    "amqp-connectionUriType": "AMQPConnections.*",
+    "acceptorConfigurationType": "acceptorConfigurations.*",
+    "connectorConfigurationType": "connectorConfigurations.*"
+  }
+}
